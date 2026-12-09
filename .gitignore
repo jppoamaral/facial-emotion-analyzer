@@ -1,0 +1,13 @@
+# Model weights and downloads (weights are hosted on the Hugging Face Space)
+*.pt
+*.pth
+*.tflite
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# Gradio
+flagged/
+.gradio/

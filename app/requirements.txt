@@ -1,0 +1,6 @@
+torch
+torchvision
+mediapipe
+grad-cam
+numpy
+pillow
